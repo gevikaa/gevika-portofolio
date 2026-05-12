@@ -1,0 +1,882 @@
+/* =========================================
+   REVEAL ANIMATION
+========================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(80px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================================
+   FADE LEFT
+========================================= */
+
+.fade-left {
+  opacity: 0;
+  transform: translateX(-100px);
+  transition: 1s ease;
+}
+
+.fade-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* =========================================
+   FADE RIGHT
+========================================= */
+
+.fade-right {
+  opacity: 0;
+  transform: translateX(100px);
+  transition: 1s ease;
+}
+
+.fade-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* =========================================
+   ZOOM IN
+========================================= */
+
+.zoom-in {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: 1s ease;
+}
+
+.zoom-in.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* =========================================
+   FLOATING ANIMATION
+========================================= */
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* =========================================
+   PULSE GLOW
+========================================= */
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.25;
+  }
+
+  50% {
+    transform: scale(1.08);
+    opacity: 0.4;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 0.25;
+  }
+}
+
+/* =========================================
+   ROTATE
+========================================= */
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   LOADER SPIN
+========================================= */
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   HERO TEXT GLOW
+========================================= */
+
+@keyframes textGlow {
+  0% {
+    text-shadow:
+      0 0 5px rgba(139, 92, 246, 0.2),
+      0 0 10px rgba(139, 92, 246, 0.2);
+  }
+
+  50% {
+    text-shadow:
+      0 0 15px rgba(139, 92, 246, 0.5),
+      0 0 35px rgba(139, 92, 246, 0.5);
+  }
+
+  100% {
+    text-shadow:
+      0 0 5px rgba(139, 92, 246, 0.2),
+      0 0 10px rgba(139, 92, 246, 0.2);
+  }
+}
+
+/* =========================================
+   PARTICLE FLOAT
+========================================= */
+
+@keyframes particleMove {
+  from {
+    transform: translateY(100vh) scale(0);
+  }
+
+  to {
+    transform: translateY(-100vh) scale(1);
+  }
+}
+
+/* =========================================
+   BUTTON GLOW
+========================================= */
+
+@keyframes buttonGlow {
+  0% {
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.2);
+  }
+
+  50% {
+    box-shadow:
+      0 0 25px rgba(139, 92, 246, 0.5),
+      0 0 50px rgba(139, 92, 246, 0.3);
+  }
+
+  100% {
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.2);
+  }
+}
+
+/* =========================================
+   GRADIENT MOVE
+========================================= */
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* =========================================
+   BOUNCE
+========================================= */
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* =========================================
+   NAVBAR SLIDE
+========================================= */
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   CARD HOVER FLOAT
+========================================= */
+
+@keyframes cardFloat {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   SHIMMER EFFECT
+========================================= */
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* =========================================
+   MODAL OPEN
+========================================= */
+
+@keyframes modalOpen {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================
+   MODAL CLOSE
+========================================= */
+
+@keyframes modalClose {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+}
+
+/* =========================================
+   ROTATING BORDER
+========================================= */
+
+@keyframes borderRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   SOFT BLINK
+========================================= */
+
+@keyframes softBlink {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   HERO IMAGE SHADOW
+========================================= */
+
+@keyframes shadowPulse {
+  0% {
+    filter: drop-shadow(0 0 15px rgba(139, 92, 246, 0.2));
+  }
+
+  50% {
+    filter: drop-shadow(0 0 45px rgba(139, 92, 246, 0.5));
+  }
+
+  100% {
+    filter: drop-shadow(0 0 15px rgba(139, 92, 246, 0.2));
+  }
+}
+
+/* =========================================
+   LINE GLOW
+========================================= */
+
+@keyframes lineGlow {
+  0% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.2;
+  }
+}
+
+/* =========================================
+   TYPE CURSOR
+========================================= */
+
+@keyframes blinkCursor {
+  0% {
+    border-color: #8b5cf6;
+  }
+
+  50% {
+    border-color: transparent;
+  }
+
+  100% {
+    border-color: #8b5cf6;
+  }
+}
+
+/* =========================================
+   HERO BACKGROUND MOVE
+========================================= */
+
+@keyframes bgMove {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate(20px, -20px) rotate(180deg);
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
+/* =========================================
+   ICON FLOAT
+========================================= */
+
+@keyframes iconFloat {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   WAVE EFFECT
+========================================= */
+
+@keyframes wave {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(10deg);
+  }
+
+  50% {
+    transform: rotate(0deg);
+  }
+
+  75% {
+    transform: rotate(-10deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+/* =========================================
+   SCALE IN
+========================================= */
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   FADE IN
+========================================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* =========================================
+   SLIDE LEFT
+========================================= */
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================================
+   SLIDE RIGHT
+========================================= */
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* =========================================
+   SLIDE UP
+========================================= */
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   SLIDE DOWN
+========================================= */
+
+@keyframes slideDown2 {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   GLASS SHINE
+========================================= */
+
+@keyframes glassShine {
+  0% {
+    left: -100%;
+  }
+
+  100% {
+    left: 120%;
+  }
+}
+
+/* =========================================
+   HOVER TILT
+========================================= */
+
+.project-card:hover {
+  transform: perspective(1000px) rotateX(4deg) rotateY(-4deg) translateY(-10px);
+}
+
+/* =========================================
+   SKILL ICON ANIMATION
+========================================= */
+
+.skill-card i {
+  animation: iconFloat 4s ease-in-out infinite;
+}
+
+/* =========================================
+   HERO TITLE GLOW
+========================================= */
+
+.hero-content h1 {
+  animation: textGlow 4s infinite;
+}
+
+/* =========================================
+   BUTTON ANIMATION
+========================================= */
+
+.btn-primary {
+  animation: buttonGlow 4s infinite;
+}
+
+/* =========================================
+   HERO IMAGE EFFECT
+========================================= */
+
+.hero-image img {
+  animation:
+    float 5s ease-in-out infinite,
+    shadowPulse 5s infinite;
+}
+
+/* =========================================
+   TIMELINE LINE EFFECT
+========================================= */
+
+.timeline::before {
+  animation: lineGlow 3s infinite;
+}
+
+/* =========================================
+   MODAL ACTIVE
+========================================= */
+
+.modal.active .modal-content {
+  animation: modalOpen 0.5s ease;
+}
+
+/* =========================================
+   GLASS CARD SHINE
+========================================= */
+
+.glass-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -100%;
+
+  width: 50%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+
+  animation: glassShine 6s infinite;
+}
+
+.glass-card {
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================================
+   HOVER SCALE
+========================================= */
+
+.skill-card:hover,
+.stat-card:hover,
+.project-card:hover,
+.glass-card:hover {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+/* =========================================
+   TYPING CURSOR
+========================================= */
+
+.typing {
+  border-right: 3px solid #8b5cf6;
+
+  padding-right: 6px;
+
+  animation: blinkCursor 0.8s infinite;
+}
+
+/* =========================================
+   PREMIUM REVEAL ANIMATION
+========================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(80px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+  will-change: transform, opacity;
+}
+
+/* ACTIVE */
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* LEFT */
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-100px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.reveal-left.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* RIGHT */
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(100px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.reveal-right.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ZOOM */
+
+.reveal-zoom {
+  opacity: 0;
+  transform: scale(0.8);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.reveal-zoom.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ROTATE */
+
+.reveal-rotate {
+  opacity: 0;
+  transform: rotate(5deg) translateY(80px);
+  transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.reveal-rotate.active {
+  opacity: 1;
+  transform: rotate(0deg) translateY(0);
+}
+
+/* =========================================
+   STAGGER DELAY
+========================================= */
+
+.reveal-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.reveal-delay-2 {
+  transition-delay: 0.2s;
+}
+
+.reveal-delay-3 {
+  transition-delay: 0.3s;
+}
+
+.reveal-delay-4 {
+  transition-delay: 0.4s;
+}
+
+.reveal-delay-5 {
+  transition-delay: 0.5s;
+}
+
+/* =========================================
+   FLOATING EFFECT
+========================================= */
+
+.floating {
+  animation: floating 5s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* =========================================
+   GLOW PULSE
+========================================= */
+
+.glow-pulse {
+  animation: glowPulse 3s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.2);
+  }
+
+  50% {
+    box-shadow: 0 0 50px rgba(139, 92, 246, 0.5);
+  }
+
+  100% {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.2);
+  }
+}
+
+/* =========================================
+   HERO TITLE EFFECT
+========================================= */
+
+.hero h1 {
+  animation: heroFade 1.5s ease;
+}
+
+.hero h2 {
+  animation: heroFade 2s ease;
+}
+
+.hero p {
+  animation: heroFade 2.5s ease;
+}
+
+@keyframes heroFade {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   BUTTON HOVER
+========================================= */
+
+.btn {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease,
+    background 0.4s ease;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.project-card,
+.skill-card,
+.stat-card,
+.glass-card {
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease,
+    border 0.5s ease;
+}
+
+.project-card:hover,
+.skill-card:hover,
+.stat-card:hover,
+.glass-card:hover {
+  transform: translateY(-10px);
+}

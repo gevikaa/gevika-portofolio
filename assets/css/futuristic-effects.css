@@ -1,0 +1,566 @@
+/* =========================================
+   FUTURISTIC LIGHT BEAMS
+========================================= */
+
+.light-beam {
+  position: absolute;
+
+  width: 300px;
+  height: 120vh;
+
+  background: linear-gradient(to bottom, rgba(139, 92, 246, 0.18), transparent);
+
+  filter: blur(40px);
+
+  transform: rotate(25deg);
+
+  animation: beamMove 12s linear infinite;
+
+  pointer-events: none;
+
+  z-index: -2;
+}
+
+.light-beam.beam-2 {
+  left: 60%;
+  animation-delay: 4s;
+}
+
+.light-beam.beam-3 {
+  left: 20%;
+  animation-delay: 8s;
+}
+
+/* =========================================
+   CYBER GRID
+========================================= */
+
+.cyber-grid {
+  position: fixed;
+
+  inset: 0;
+
+  background-image:
+    linear-gradient(rgba(139, 92, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.05) 1px, transparent 1px);
+
+  background-size: 60px 60px;
+
+  mask-image: radial-gradient(circle at center, black 30%, transparent 100%);
+
+  pointer-events: none;
+
+  z-index: -5;
+}
+
+/* =========================================
+   HOLOGRAM EFFECT
+========================================= */
+
+.hologram {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.hologram::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(255, 255, 255, 0.04),
+    transparent
+  );
+
+  animation: hologramScan 4s linear infinite;
+}
+
+.hologram::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+
+  pointer-events: none;
+}
+
+/* =========================================
+   CYBER BORDER
+========================================= */
+
+.cyber-border {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.cyber-border::before {
+  content: "";
+
+  position: absolute;
+
+  inset: -2px;
+
+  background: linear-gradient(90deg, #8b5cf6, #d946ef, #8b5cf6);
+
+  background-size: 300% 300%;
+
+  animation: borderFlow 6s linear infinite;
+
+  z-index: -1;
+
+  border-radius: inherit;
+}
+
+/* =========================================
+   NEON CARD
+========================================= */
+
+.neon-card {
+  position: relative;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  overflow: hidden;
+}
+
+.neon-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 150px;
+  height: 150px;
+
+  background: radial-gradient(rgba(139, 92, 246, 0.25), transparent 70%);
+
+  top: -75px;
+  right: -75px;
+
+  opacity: 0;
+
+  transition: 0.5s;
+}
+
+.neon-card:hover::before {
+  opacity: 1;
+}
+
+/* =========================================
+   FUTURE LINES
+========================================= */
+
+.future-line {
+  position: absolute;
+
+  width: 1px;
+  height: 100vh;
+
+  background: linear-gradient(
+    transparent,
+    rgba(139, 92, 246, 0.35),
+    transparent
+  );
+
+  animation: linePulse 5s infinite;
+
+  pointer-events: none;
+}
+
+.future-line.line-1 {
+  left: 15%;
+}
+
+.future-line.line-2 {
+  left: 50%;
+  animation-delay: 2s;
+}
+
+.future-line.line-3 {
+  left: 85%;
+  animation-delay: 4s;
+}
+
+/* =========================================
+   DIGITAL NOISE
+========================================= */
+
+.digital-noise {
+  position: fixed;
+
+  inset: 0;
+
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+
+  background-size: 4px 4px;
+
+  opacity: 0.08;
+
+  pointer-events: none;
+
+  z-index: -4;
+}
+
+/* =========================================
+   GLOW ORBS
+========================================= */
+
+.glow-orb {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(100px);
+
+  opacity: 0.2;
+
+  animation: orbDrift 14s ease-in-out infinite;
+}
+
+.glow-orb.purple {
+  width: 300px;
+  height: 300px;
+
+  background: #8b5cf6;
+
+  top: 10%;
+  left: 10%;
+}
+
+.glow-orb.pink {
+  width: 260px;
+  height: 260px;
+
+  background: #d946ef;
+
+  bottom: 10%;
+  right: 10%;
+}
+
+/* =========================================
+   CYBER DOTS
+========================================= */
+
+.cyber-dot {
+  position: absolute;
+
+  width: 6px;
+  height: 6px;
+
+  background: #8b5cf6;
+
+  border-radius: 50%;
+
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.8);
+
+  animation: cyberPulse 3s infinite;
+}
+
+/* =========================================
+   DATA FLOW EFFECT
+========================================= */
+
+.data-flow {
+  position: absolute;
+
+  width: 120px;
+  height: 2px;
+
+  background: linear-gradient(to right, rgba(139, 92, 246, 0.8), transparent);
+
+  border-radius: 50px;
+
+  animation: dataMove 5s linear infinite;
+}
+
+/* =========================================
+   FLOATING ICONS
+========================================= */
+
+.floating-icon {
+  position: absolute;
+
+  color: rgba(139, 92, 246, 0.18);
+
+  font-size: 28px;
+
+  animation: floatingIcons 10s ease-in-out infinite;
+}
+
+/* =========================================
+   FUTURISTIC BLUR PANEL
+========================================= */
+
+.blur-panel {
+  background: rgba(255, 255, 255, 0.04);
+
+  backdrop-filter: blur(25px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================================
+   SCANNING EFFECT
+========================================= */
+
+.scanner {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+}
+
+.scanner::before {
+  content: "";
+
+  position: absolute;
+
+  width: 100%;
+  height: 120px;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(139, 92, 246, 0.08),
+    transparent
+  );
+
+  animation: scanMove 5s linear infinite;
+}
+
+/* =========================================
+   FUTURISTIC GLOW TEXT
+========================================= */
+
+.future-text {
+  background: linear-gradient(to right, #8b5cf6, #d946ef, #ffffff);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow: 0 0 25px rgba(139, 92, 246, 0.35);
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes beamMove {
+  0% {
+    transform: translateX(-300px) rotate(25deg);
+  }
+
+  100% {
+    transform: translateX(140vw) rotate(25deg);
+  }
+}
+
+@keyframes hologramScan {
+  0% {
+    transform: translateY(-100%);
+  }
+
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes borderFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes linePulse {
+  0% {
+    opacity: 0.2;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes orbDrift {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(40px, -30px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes cyberPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: scale(1.8);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+}
+
+@keyframes dataMove {
+  0% {
+    transform: translateX(-200px);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(120vw);
+    opacity: 0;
+  }
+}
+
+@keyframes floatingIcons {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-25px) rotate(10deg);
+  }
+
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes scanMove {
+  0% {
+    transform: translateY(-150%);
+  }
+
+  100% {
+    transform: translateY(150%);
+  }
+}
+
+/* =========================================
+   HOVER EFFECTS
+========================================= */
+
+.neon-hover {
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.neon-hover:hover {
+  transform: translateY(-10px) scale(1.02);
+
+  box-shadow:
+    0 20px 60px rgba(139, 92, 246, 0.25),
+    0 0 80px rgba(139, 92, 246, 0.15);
+}
+
+/* =========================================
+   FUTURE BUTTON
+========================================= */
+
+.future-btn {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.future-btn::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+
+  transform: translateX(-100%);
+
+  transition: 0.8s;
+}
+
+.future-btn:hover::after {
+  transform: translateX(100%);
+}
+
+/* =========================================
+   MOBILE OPTIMIZATION
+========================================= */
+
+@media (max-width: 768px) {
+  .light-beam,
+  .future-line,
+  .scanner {
+    display: none;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .light-beam,
+  .cyber-dot,
+  .data-flow,
+  .floating-icon,
+  .scanner::before {
+    animation: none !important;
+  }
+}
